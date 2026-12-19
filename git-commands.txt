@@ -1,0 +1,16 @@
+DVP14019 WEEK02 ASSIGNMENT 
+
+mkdir devops-git-basics
+git init
+git branch -m main
+git branch
+git add . or git add README.md version.txt
+git status
+git commit -m “ Commit readme.md and version.txt file with v1.0.0 ” 
+git remote add origin https://github.com/yuvasjp/devops-git-basics.git
+git push -u origin main
+echo “Version updated to V1.0.1” >version.txt
+git add . or git add version.txt
+git commit -m "now the version is changed to V1.0.1"
+git push origin main
+git log
